@@ -5,10 +5,10 @@ The goal of this project is to completely automate AIS data processing into trac
 Vessel traffic is obtained from [Marine Cadastre](https://marinecadastre.gov/AIS/) and is provided by USCG, BOEM, and NOAA.  Additional information can be found on the website.  AIS data is currently available for years 2009 thru 2020.
 
 Monthly tracks organized into separate yearly file geodatabases. 
-Example: "AIS_Tracks_2020.gdb"
-* Vessel_Tracks_2020_01
-* Vessel_Tracks_2020_02
-* Vessel_Tracks_2020_03
+Example: "US_Vessel_Traffic_2020.gdb"
+* US_Vessel_Traffic_2020_01
+* US_Vessel_Traffic_2020_02
+* US_Vessel_Traffic_2020_03
 
 **Field Attributes**
 * Start_Date
