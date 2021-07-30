@@ -11,18 +11,23 @@ Example: "US_Vessel_Traffic_2020.gdb"
 * US_Vessel_Traffic_2020_03
 
 **Field Attributes**
-* Start_Date
-* End_Date
+* mmsi
+* vessel_name
+* imo
 * vessel_type
-* vessel_group
-* vessel_class
-* vertices
-* MEAN_COG (Course Over Ground)
-* MEAN_SOG (Speed Over Ground)
 * length
 * width
 * draft
+* vertices
+* mean_sog (speed over ground)
+* mean cog (course over ground)
+* mean_heading (degrees)
+* track_duration (seconds)
+* start_date
+* end_date
 * month
 * day
+* vessel_group
+* vessel_class
 * transceiver class (not available prior to 2017)
 
