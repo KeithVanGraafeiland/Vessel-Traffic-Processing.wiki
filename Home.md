@@ -1,6 +1,6 @@
 Welcome to the Vessel-Traffic-Processing wiki!
 
-The goal of this project is to completely automate AIS data processing into tracks and supporting deliverables to support the [Esri vessel traffic web application](https://livingatlas.arcgis.com/vessel-traffic/).
+The goal of this project is to completely automate AIS data processing into tracks and supporting deliverables to support the [Esri U.S. Vessel Traffic Web Application](https://livingatlas.arcgis.com/vessel-traffic/).
 
 Monthly tracks organized into separate yearly file geodatabases. 
 Example: "AIS_Tracks_2020.fgdb"
