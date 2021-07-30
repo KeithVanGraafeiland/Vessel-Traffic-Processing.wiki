@@ -2,8 +2,10 @@ Welcome to the Vessel-Traffic-Processing wiki!
 
 The goal of this project is to completely automate AIS data processing into tracks and supporting deliverables to support the [Esri U.S. Vessel Traffic Web Application](https://livingatlas.arcgis.com/vessel-traffic/).
 
+Vessel traffic is obtained from [Marine Cadastre](https://marinecadastre.gov/AIS/) and is provided by USCG, BOEM, and NOAA.  Additional information can be found on the website.  AIS data is currently available for years 2009 thru 2020.
+
 Monthly tracks organized into separate yearly file geodatabases. 
-Example: "AIS_Tracks_2020.fgdb"
+Example: "AIS_Tracks_2020.gdb"
 * Vessel_Tracks_2020_01
 * Vessel_Tracks_2020_02
 * Vessel_Tracks_2020_03
@@ -22,3 +24,5 @@ Example: "AIS_Tracks_2020.fgdb"
 * draft
 * month
 * day
+* transceiver class (not available prior to 2017)
+
